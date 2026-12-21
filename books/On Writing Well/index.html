@@ -15,17 +15,20 @@
         <link href="../../css/solid.min.css" rel="stylesheet">
         <link href="../../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../../css/base.css" rel="stylesheet">
-        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
-        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
-        <link href="../../stylesheets/library.css?v=library-9" rel="stylesheet">
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
-        <script>hljs.highlightAll();</script> 
+        <link href="../../stylesheets/library.css?v=wiki-3" rel="stylesheet"> 
     </head>
 
     <body>
-        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+        <div class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
             <div class="container">
+  <a class="visually-hidden-focusable rw-skip" href="#rw-content">Skip to content</a>
+  
                 <a class="navbar-brand" href="../..">Reading Wiki</a>
+  
+    <button type="button" class="rw-search ms-auto" data-bs-toggle="modal"
+            data-bs-target="#mkdocs_search_modal" aria-haspopup="dialog">Search</button>
+  
+
                 <!-- Expander button -->
                 <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -33,28 +36,32 @@
 
                 <!-- Expanded navigation -->
                 <div id="navbar-collapse" class="navbar-collapse collapse">
-                        <!-- Main navigation -->
-                        <ul class="nav navbar-nav">
-                            <li class="nav-item">
-                                <a href="../.." class="nav-link">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../" class="nav-link">Books</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../../topics/" class="nav-link">Topics</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../../projects/" class="nav-link">Projects</a>
-                            </li>
-                        </ul>
+  <nav class="rw-sections d-lg-none" aria-label="Sections">
+  
+    
+    
+    <a href="../..">Home</a>
+  
+    
+    
+    <a href="../../notes/">Notes</a>
+  
+    
+    
+    <a href="../" aria-current="location">Books</a>
+  
+    
+    
+    <a href="../../topics/">Topics</a>
+  
+    
+    
+    <a href="../../projects/">Projects</a>
+  
+</nav>
 
-                    <ul class="nav navbar-nav ms-md-auto">
-                        <li class="nav-item">
-                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
-                                <i class="fa fa-search"></i> Search
-                            </a>
-                        </li>
+
+                    <ul class="nav navbar-nav ms-md-auto"><li class="d-none"><ul></ul></li>
                     </ul>
                 </div>
             </div>
@@ -62,37 +69,73 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
-    <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
-            <span class="fa fa-angle-down"></span>
-        </button>
-    </div>
-
+  
+  
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
-        <ul class="nav flex-column">
-            
-            <li class="nav-item" data-bs-level="1"><a href="#on-writing-well" class="nav-link">On Writing Well</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#reading-log" class="nav-link">Reading log</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#notes" class="nav-link">Notes</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#source" class="nav-link">Source</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-              </ul>
-            </li>
-        </ul>
+    
+  
+  
+  <aside class="d-none d-lg-block col-lg-3">
+    <div class="rw-sidebar">
+      
+      <nav class="bs-sidebar rw-sections" aria-label="Sections">
+        
+  
+    
+    
+    <a href="../..">Home</a>
+  
+    
+    
+    <a href="../../notes/">Notes</a>
+  
+    
+    
+    <a href="../" aria-current="location">Books</a>
+  
+    
+    
+    <a href="../../topics/">Topics</a>
+  
+    
+    
+    <a href="../../projects/">Projects</a>
+  
+
+      </nav>
+      
+        <nav class="rw-outline" aria-label="On this page">
+          <p>On this page</p>
+          
+    
+      <a href="#reading-log">Reading log</a>
+    
+      <a href="#notes">Notes</a>
+    
+      <a href="#source">Source</a>
+    
+  
+        </nav>
+      
     </div>
-</div></div>
-                    <div class="col-md-9" role="main">
+  </aside>
+  
+  <main id="rw-content" class="col-lg-9 rw-article" role="main" tabindex="-1">
+    
+      <details class="d-lg-none rw-jump">
+        <summary>On this page</summary>
+        
+    
+      <a href="#reading-log">Reading log</a>
+    
+      <a href="#notes">Notes</a>
+    
+      <a href="#source">Source</a>
+    
+  
+      </details>
+    
+    
 
 <p><img class="rw-page-cover" alt="" src="https://bugsblog.neocities.org/Bookcovers/71bIiz4wX0L._AC_UF1000,1000_QL80_.jpg"></p>
 <h1 id="on-writing-well">On Writing Well</h1>
@@ -105,7 +148,9 @@
 <h2 id="notes">Notes</h2>
 <p>Notes and reading references go here.</p>
 <h2 id="source">Source</h2>
-<p><a href="https://bugsblog.neocities.org/">Bugs's Bookshelf</a></p></div>
+<p><a href="https://bugsblog.neocities.org/">Bugs's Bookshelf</a></p>
+  </main>
+
             </div>
         </div>
 
@@ -119,7 +164,7 @@
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
         <script src="../../js/base.js"></script>
-        <script src="../../javascripts/library.js?v=book-cards-2"></script>
+        <script src="../../javascripts/library.js?v=wiki-1"></script>
         <script src="../../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
