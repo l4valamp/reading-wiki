@@ -101,6 +101,14 @@ li::marker { color: var(--pencil); }
 .rw-article :is(ul, ol) :is(ul, ol) { margin-bottom: 0; }
 .rw-article a { text-decoration-thickness: 1px; text-underline-offset: .16em; }
 main hr { margin: 1.2rem 0; border-color: var(--rule); opacity: 1; }
+.rw-youtube {
+  display: block;
+  clear: both;
+  width: min(100%, 560px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
 main img { max-width: 100%; height: auto; }
 code, pre, blockquote { color: var(--ink); background: var(--wash); border: none; }
 pre, blockquote { padding: .65rem .9rem; border-left: 2px solid var(--rule); }
