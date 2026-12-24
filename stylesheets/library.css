@@ -130,7 +130,34 @@ main ul.rw-book-grid {
   padding: 0;
   margin: 1rem 0 1.8rem;
 }
-.rw-book-link { display: block; text-decoration: none; }
+.rw-book-link { display: block; text-decoration: none; scroll-margin-bottom: 1.25rem; }
+.rw-note-bar {
+  display: block;
+  position: relative;
+  margin-top: 4px;
+  height: 5px;
+  background: var(--rule);
+}
+.rw-note-bar::before {
+  content: "";
+  display: block;
+  width: var(--fill);
+  height: 100%;
+  background: var(--brick);
+}
+/* Use the cover link's existing keyboard stop and the gap below each row. */
+.rw-book-link:is(:hover, :focus-visible) .rw-note-bar::after {
+  content: attr(aria-label);
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  white-space: nowrap;
+  font: .8rem/1.1 Georgia, serif;
+  background: var(--paper);
+  color: var(--ink);
+}
 .rw-book-cover {
   display: block;
   position: relative;
