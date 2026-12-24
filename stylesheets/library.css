@@ -27,6 +27,7 @@ body::before, body > footer hr, .modal-footer:empty { display: none; }
 .container { max-width: 62rem; padding-inline: 1.25rem; }
 a { color: var(--link); text-decoration: underline; text-underline-offset: .14em; }
 a:visited { color: #655178; }
+.rw-unpublished { color: #696969; }
 a:hover { color: var(--brick); }
 :focus-visible { outline: 2px solid var(--brick); outline-offset: 3px; }
 
